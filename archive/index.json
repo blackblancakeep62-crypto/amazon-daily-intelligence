@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-02",
+  "latest": "2026-12-04",
   "reports": [
+    {
+      "date": "2026-12-04",
+      "url": "archive/Amazon_Daily_Intelligence_2026-12-04.html",
+      "status": "A",
+      "status_label": "有新增",
+      "status_source": "existing_notification_decision",
+      "selected_count": 5,
+      "selected_count_source": "recall_candidates.SELECTED",
+      "short_title": "TIC验证可向多家机构询价",
+      "title_source": "selected_source_link",
+      "title_original": "TIC 验证可向多家机构询价，先比较再下 TRF 订单",
+      "selected_item_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/2493877b-8dc0-470a-baf8-4de56f46ec96"
+    },
     {
       "date": "2026-12-02",
       "url": "archive/Amazon_Daily_Intelligence_2026-12-02.html",
@@ -628,6 +641,19 @@
     }
   ],
   "history_reports": [
+    {
+      "date": "2026-12-04",
+      "url": "archive/Amazon_Daily_Intelligence_2026-12-04.html",
+      "status": "A",
+      "status_label": "有新增",
+      "status_source": "existing_notification_decision",
+      "selected_count": 5,
+      "selected_count_source": "recall_candidates.SELECTED",
+      "short_title": "TIC验证可向多家机构询价",
+      "title_source": "selected_source_link",
+      "title_original": "TIC 验证可向多家机构询价，先比较再下 TRF 订单",
+      "selected_item_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/2493877b-8dc0-470a-baf8-4de56f46ec96"
+    },
     {
       "date": "2026-12-02",
       "url": "archive/Amazon_Daily_Intelligence_2026-12-02.html",
