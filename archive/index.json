@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-04",
+  "latest": "2026-12-07",
   "reports": [
+    {
+      "date": "2026-12-07",
+      "url": "archive/Amazon_Daily_Intelligence_2026-12-07.html",
+      "status": "A",
+      "status_label": "有新增",
+      "status_source": "existing_notification_decision",
+      "selected_count": 2,
+      "selected_count_source": "recall_candidates.SELECTED",
+      "short_title": "卖家平台上线退货管理页",
+      "title_source": "selected_source_link",
+      "title_original": "新版 Seller Central 上线退货管理页，可跨店筛选与处理请求",
+      "selected_item_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/9cb7e65b-620b-4cde-b401-d0e7c1f4bb3a"
+    },
     {
       "date": "2026-12-04",
       "url": "archive/Amazon_Daily_Intelligence_2026-12-04.html",
@@ -641,6 +654,19 @@
     }
   ],
   "history_reports": [
+    {
+      "date": "2026-12-07",
+      "url": "archive/Amazon_Daily_Intelligence_2026-12-07.html",
+      "status": "A",
+      "status_label": "有新增",
+      "status_source": "existing_notification_decision",
+      "selected_count": 2,
+      "selected_count_source": "recall_candidates.SELECTED",
+      "short_title": "卖家平台上线退货管理页",
+      "title_source": "selected_source_link",
+      "title_original": "新版 Seller Central 上线退货管理页，可跨店筛选与处理请求",
+      "selected_item_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/9cb7e65b-620b-4cde-b401-d0e7c1f4bb3a"
+    },
     {
       "date": "2026-12-04",
       "url": "archive/Amazon_Daily_Intelligence_2026-12-04.html",
