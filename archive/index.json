@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-07",
+  "latest": "2026-12-18",
   "reports": [
+    {
+      "date": "2026-12-18",
+      "url": "archive/Amazon_Daily_Intelligence_2026-12-18.html",
+      "status": "A",
+      "status_label": "有新增",
+      "status_source": "existing_notification_decision",
+      "selected_count": 5,
+      "selected_count_source": "recall_candidates.SELECTED",
+      "short_title": null,
+      "title_source": null,
+      "title_original": null,
+      "selected_item_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/36c41255-5d3c-4f21-a856-35e330909589"
+    },
     {
       "date": "2026-12-07",
       "url": "archive/Amazon_Daily_Intelligence_2026-12-07.html",
@@ -654,6 +667,19 @@
     }
   ],
   "history_reports": [
+    {
+      "date": "2026-12-18",
+      "url": "archive/Amazon_Daily_Intelligence_2026-12-18.html",
+      "status": "A",
+      "status_label": "有新增",
+      "status_source": "existing_notification_decision",
+      "selected_count": 5,
+      "selected_count_source": "recall_candidates.SELECTED",
+      "short_title": null,
+      "title_source": null,
+      "title_original": null,
+      "selected_item_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/36c41255-5d3c-4f21-a856-35e330909589"
+    },
     {
       "date": "2026-12-07",
       "url": "archive/Amazon_Daily_Intelligence_2026-12-07.html",
