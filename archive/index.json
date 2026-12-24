@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-18",
+  "latest": "2026-12-24",
   "reports": [
+    {
+      "date": "2026-12-24",
+      "url": "archive/Amazon_Daily_Intelligence_2026-12-24.html",
+      "status": "A",
+      "status_label": "有新增",
+      "status_source": "existing_notification_decision",
+      "selected_count": 8,
+      "selected_count_source": "recall_candidates.SELECTED",
+      "short_title": "美英站账户健康支持假期暂停",
+      "title_source": "selected_source_link",
+      "title_original": "美英站账户健康支持假期暂停，自助回复仍可用",
+      "selected_item_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/969a6681-bffc-418f-9ae8-d26f3171cfe4"
+    },
     {
       "date": "2026-12-18",
       "url": "archive/Amazon_Daily_Intelligence_2026-12-18.html",
@@ -667,6 +680,19 @@
     }
   ],
   "history_reports": [
+    {
+      "date": "2026-12-24",
+      "url": "archive/Amazon_Daily_Intelligence_2026-12-24.html",
+      "status": "A",
+      "status_label": "有新增",
+      "status_source": "existing_notification_decision",
+      "selected_count": 8,
+      "selected_count_source": "recall_candidates.SELECTED",
+      "short_title": "美英站账户健康支持假期暂停",
+      "title_source": "selected_source_link",
+      "title_original": "美英站账户健康支持假期暂停，自助回复仍可用",
+      "selected_item_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/969a6681-bffc-418f-9ae8-d26f3171cfe4"
+    },
     {
       "date": "2026-12-18",
       "url": "archive/Amazon_Daily_Intelligence_2026-12-18.html",
